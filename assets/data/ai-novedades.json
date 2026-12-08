@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:41:11.964Z",
+  "generated_at": "2026-12-08T08:05:05.050Z",
   "lookback_hours": 72,
   "stack_focus": [
     "OpenClaw",
@@ -20,41 +20,6 @@
     "relevant_count": 8,
     "telegram_summary": [
       {
-        "technology": "Codex",
-        "title": "skilltotal 1.27.0",
-        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-        "score": 100,
-        "url": "https://pypi.org/project/skilltotal/1.27.0/"
-      },
-      {
-        "technology": "Claude",
-        "title": "roshi-signal-mcp 0.4.0",
-        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-        "score": 100,
-        "url": "https://pypi.org/project/roshi-signal-mcp/0.4.0/"
-      },
-      {
-        "technology": "Claude",
-        "title": "roshi-recorder-mcp 0.3.0",
-        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-        "score": 100,
-        "url": "https://pypi.org/project/roshi-recorder-mcp/0.3.0/"
-      },
-      {
-        "technology": "Claude",
-        "title": "roshi-google-messages-mcp 0.3.0",
-        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-        "score": 100,
-        "url": "https://pypi.org/project/roshi-google-messages-mcp/0.3.0/"
-      },
-      {
-        "technology": "Claude",
-        "title": "roshi-google-chat-mcp added to PyPI",
-        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-        "score": 100,
-        "url": "https://pypi.org/project/roshi-google-chat-mcp/"
-      },
-      {
         "technology": "OpenClaw",
         "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
         "benefit": "Puede mejorar el router, las tareas recurrentes, la mensajeria Telegram o la experiencia de asistente local.",
@@ -62,11 +27,18 @@
         "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
       },
       {
-        "technology": "Claude",
-        "title": "tend 0.3.30",
-        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-        "score": 94,
-        "url": "https://pypi.org/project/tend/0.3.30/"
+        "technology": "Codex",
+        "title": "0.176.0-alpha.39",
+        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+        "score": 90,
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39"
+      },
+      {
+        "technology": "Codex",
+        "title": "0.176.0-alpha.38",
+        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+        "score": 90,
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38"
       },
       {
         "technology": "Codex",
@@ -74,109 +46,47 @@
         "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
         "score": 90,
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37"
+      },
+      {
+        "technology": "Codex",
+        "title": "0.176.0-alpha.36",
+        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+        "score": 90,
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36"
+      },
+      {
+        "technology": "Codex",
+        "title": "0.176.0-alpha.35",
+        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+        "score": 90,
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35"
+      },
+      {
+        "technology": "Claude",
+        "title": "FERS 0.2.51",
+        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+        "score": 86,
+        "url": "https://pypi.org/project/fers/0.2.51/"
+      },
+      {
+        "technology": "OpenClaw",
+        "title": "zerochat 11.25.0",
+        "benefit": "Puede mejorar el router, las tareas recurrentes, la mensajeria Telegram o la experiencia de asistente local.",
+        "score": 82,
+        "url": "https://pypi.org/project/zerochat/11.25.0/"
       }
     ]
   },
   "items": [
     {
       "id": 1,
-      "kind": "newsapi",
-      "technology": "Codex",
-      "title": "skilltotal 1.27.0",
-      "summary": "Static security scanner for npm and PyPI packages, MCP servers, agent skills and VS Code extensions. Runs locally, never runs the code, no LLM.",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/skilltotal/1.27.0/",
-      "published_at": "2026-12-06T21:56:35.000Z",
-      "score": 100,
-      "tags": [
-        "Codex",
-        "Infra AI"
-      ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-      "relevant": true
-    },
-    {
-      "id": 2,
-      "kind": "newsapi",
-      "technology": "Claude",
-      "title": "roshi-signal-mcp 0.4.0",
-      "summary": "Roshi's Signal MCP — Local-only Signal Desktop 7.x/8.x MCP server, Antigravity/Claude/Codex plugin, and CLI for search, crash-safe media export, lockable ignore lists & redaction, watch triggers, and optional sending",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/roshi-signal-mcp/0.4.0/",
-      "published_at": "2026-12-06T21:54:32.000Z",
-      "score": 100,
-      "tags": [
-        "Claude",
-        "Codex",
-        "Infra AI"
-      ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-      "relevant": true
-    },
-    {
-      "id": 3,
-      "kind": "newsapi",
-      "technology": "Claude",
-      "title": "roshi-recorder-mcp 0.3.0",
-      "summary": "Roshi's Recorder MCP — Google Recorder (recorder.google.com) & Local Audio Vault MCP server, Antigravity/Claude/Codex plugin, and CLI with direct RPC search, playback & section clipping, crash-safe SHA-256 sync, deletion preservation, privacy policies, watch …",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/roshi-recorder-mcp/0.3.0/",
-      "published_at": "2026-12-06T21:54:29.000Z",
-      "score": 100,
-      "tags": [
-        "Claude",
-        "Codex",
-        "ChatGPT / OpenAI",
-        "Infra AI"
-      ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-      "relevant": true
-    },
-    {
-      "id": 4,
-      "kind": "newsapi",
-      "technology": "Claude",
-      "title": "roshi-google-messages-mcp 0.3.0",
-      "summary": "Roshi's Google Messages MCP — Local-first SMS, MMS & RCS MCP server, Antigravity/Claude/Codex plugin, and CLI for messages.google.com/web with SHA-256 SQLite FTS5 vault, SMS Backup & Restore XML import, non-destructive edit/delete preservation, resumable expo…",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/roshi-google-messages-mcp/0.3.0/",
-      "published_at": "2026-12-06T21:54:25.000Z",
-      "score": 100,
-      "tags": [
-        "Claude",
-        "Codex",
-        "Infra AI"
-      ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-      "relevant": true
-    },
-    {
-      "id": 5,
-      "kind": "newsapi",
-      "technology": "Claude",
-      "title": "roshi-google-chat-mcp added to PyPI",
-      "summary": "Roshi's Google Chat MCP — The Buddha of Automated Communication. Multi-account Google Chat REST API v1 + zero-GCP Web Session MCP server, Antigravity/Claude/Codex plugin, and CLI with SHA-256 SQLite FTS5 vault, non-destructive edit/delete preservation, resuma…",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/roshi-google-chat-mcp/",
-      "published_at": "2026-12-06T21:54:23.000Z",
-      "score": 100,
-      "tags": [
-        "Claude",
-        "Codex",
-        "Infra AI"
-      ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-      "relevant": true
-    },
-    {
-      "id": 6,
       "kind": "rss",
       "technology": "OpenClaw",
       "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
       "summary": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
       "source": "Google Developers Blog",
       "source_url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/",
-      "published_at": "2026-12-07T22:41:11.051Z",
+      "published_at": "2026-12-08T08:05:04.063Z",
       "score": 98,
       "tags": [
         "OpenClaw",
@@ -187,25 +97,41 @@
       "relevant": true
     },
     {
-      "id": 7,
-      "kind": "newsapi",
-      "technology": "Claude",
-      "title": "tend 0.3.30",
-      "summary": "An autonomous junior maintainer for GitHub repos, powered by Claude or OpenAI Codex — reviews PRs, triages issues, fixes CI",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/tend/0.3.30/",
-      "published_at": "2026-12-06T21:57:50.000Z",
-      "score": 94,
+      "id": 2,
+      "kind": "github_release",
+      "technology": "Codex",
+      "title": "0.176.0-alpha.39",
+      "summary": "Release 0.176.0-alpha.39",
+      "source": "GitHub: openai/codex",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "published_at": "2026-12-08T04:11:42.000Z",
+      "score": 90,
       "tags": [
-        "Claude",
         "Codex",
         "ChatGPT / OpenAI"
       ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
       "relevant": true
     },
     {
-      "id": 8,
+      "id": 3,
+      "kind": "github_release",
+      "technology": "Codex",
+      "title": "0.176.0-alpha.38",
+      "summary": "Release 0.176.0-alpha.38",
+      "source": "GitHub: openai/codex",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "published_at": "2026-12-08T01:13:03.000Z",
+      "score": 90,
+      "tags": [
+        "Codex",
+        "ChatGPT / OpenAI"
+      ],
+      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+      "relevant": true
+    },
+    {
+      "id": 4,
       "kind": "github_release",
       "technology": "Codex",
       "title": "0.176.0-alpha.37",
@@ -222,7 +148,7 @@
       "relevant": true
     },
     {
-      "id": 9,
+      "id": 5,
       "kind": "github_release",
       "technology": "Codex",
       "title": "0.176.0-alpha.36",
@@ -239,7 +165,7 @@
       "relevant": true
     },
     {
-      "id": 10,
+      "id": 6,
       "kind": "github_release",
       "technology": "Codex",
       "title": "0.176.0-alpha.35",
@@ -256,82 +182,48 @@
       "relevant": true
     },
     {
-      "id": 11,
-      "kind": "github_release",
-      "technology": "Codex",
-      "title": "0.176.0-alpha.34",
-      "summary": "Release 0.176.0-alpha.34",
-      "source": "GitHub: openai/codex",
-      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
-      "published_at": "2026-12-07T13:00:12.000Z",
-      "score": 90,
-      "tags": [
-        "Codex",
-        "ChatGPT / OpenAI"
-      ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-      "relevant": true
-    },
-    {
-      "id": 12,
-      "kind": "github_release",
-      "technology": "Codex",
-      "title": "0.176.0-alpha.33",
-      "summary": "Release 0.176.0-alpha.33",
-      "source": "GitHub: openai/codex",
-      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
-      "published_at": "2026-12-07T10:51:27.000Z",
-      "score": 90,
-      "tags": [
-        "Codex",
-        "ChatGPT / OpenAI"
-      ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-      "relevant": true
-    },
-    {
-      "id": 13,
+      "id": 7,
       "kind": "newsapi",
-      "technology": "ChatGPT / OpenAI",
-      "title": "roshi-speech-mcp 0.2.0",
-      "summary": "Roshi's Speech MCP — 100% local fast (Kokoro-82M) & high-quality GPU (Qwen3-TTS) speech output, voice design/cloning, audio generation, procedural chimes, Antigravity attention hooks, and local HTTP/OpenAI/drop-folder trigger daemon.",
+      "technology": "Claude",
+      "title": "FERS 0.2.51",
+      "summary": "FERS structural analysis (FEM) in Python: 3D frames, trusses and plates; second-order P-Delta, modal and buckling; Eurocode 3 (EN 1993-1-1) member checks with lateral-torsional buckling; JSON CLI, MCP server and Claude skill for AI agents; solves locally",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/roshi-speech-mcp/0.2.0/",
-      "published_at": "2026-12-06T21:54:35.000Z",
+      "source_url": "https://pypi.org/project/fers/0.2.51/",
+      "published_at": "2026-12-07T07:59:17.000Z",
       "score": 86,
       "tags": [
-        "ChatGPT / OpenAI",
+        "Claude",
         "Infra AI"
       ],
-      "why_it_matters": "Puede mejorar voz, latencia, reasoning, generacion multimodal o integraciones API del stack Jarvis/OpenClaw.",
+      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
       "relevant": true
     },
     {
-      "id": 14,
+      "id": 8,
       "kind": "newsapi",
-      "technology": "Codex",
-      "title": "hol-guard 3.62.0a71",
-      "summary": "Open-source antivirus and runtime protection for AI agents, tools, MCP servers, plugins, skills, and package installs. It covers the agent events listed in its support matrix and does not cover actions an agent runs outside its hooks.",
+      "technology": "OpenClaw",
+      "title": "zerochat 11.25.0",
+      "summary": "Personal, private AI workspace and unattended agent runtime: web UI, local tools, MCP services and controller orchestration",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/hol-guard/3.62.0a71/",
-      "published_at": "2026-12-06T22:26:29.000Z",
+      "source_url": "https://pypi.org/project/zerochat/11.25.0/",
+      "published_at": "2026-12-07T08:00:20.000Z",
       "score": 82,
       "tags": [
-        "Codex",
+        "OpenClaw",
         "Infra AI"
       ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+      "why_it_matters": "Puede mejorar el router, las tareas recurrentes, la mensajeria Telegram o la experiencia de asistente local.",
       "relevant": true
     },
     {
-      "id": 15,
+      "id": 9,
       "kind": "rss",
       "technology": "ChatGPT / OpenAI",
       "title": "Build full-stack Android apps with Gemini in Google AI Studio",
       "summary": "Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI Logic, a faster HD emulator with audio, visual screenshot debugging, and direct publishing to your personal Google Play library.",
       "source": "Google Developers Blog",
       "source_url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/",
-      "published_at": "2026-12-07T22:41:11.051Z",
+      "published_at": "2026-12-08T08:05:04.063Z",
       "score": 78,
       "tags": [
         "ChatGPT / OpenAI",
@@ -341,82 +233,175 @@
       "relevant": true
     },
     {
-      "id": 16,
+      "id": 10,
       "kind": "newsapi",
-      "technology": "Claude",
-      "title": "a-mail-agents 0.15.4",
-      "summary": "Local messaging for AI coding agents: Claude Code, Codex and Antigravity sessions hand work to each other.",
+      "technology": "Infra AI",
+      "title": "pytest-mcp-server 0.4.0",
+      "summary": "Test MCP servers in CI: a pytest plugin and CLI for any server language, with a linter (incl. tool poisoning and readOnlyHint/destructiveHint annotations), schema snapshots, breaking-change diffs and a GitHub Action",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/a-mail-agents/0.15.4/",
-      "published_at": "2026-12-06T22:27:28.000Z",
-      "score": 78,
+      "source_url": "https://pypi.org/project/pytest-mcp-server/0.4.0/",
+      "published_at": "2026-12-07T07:48:09.000Z",
+      "score": 72,
       "tags": [
-        "Claude",
-        "Codex"
+        "Infra AI"
       ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
       "relevant": true
     },
     {
-      "id": 17,
+      "id": 11,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "bookamate-mcp 0.1.2",
+      "summary": "Unofficial local MCP server for the bookamat API, built on bookamate",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/bookamate-mcp/0.1.2/",
+      "published_at": "2026-12-07T08:02:05.000Z",
+      "score": 62,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
+      "id": 12,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "mcpshelf added to PyPI",
+      "summary": "Official Python client & MCP Server for MCPShelf (mcp.ritualdev.in) - Discover & audit 400+ Model Context Protocol servers and 570+ DevShelf tools",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/mcpshelf/",
+      "published_at": "2026-12-07T07:41:03.000Z",
+      "score": 62,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
+      "id": 13,
       "kind": "github_release",
       "technology": "Gemini",
-      "title": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
-      "summary": "## What's Changed * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 * chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594 **Full Changelog**: https://...",
+      "title": "Release v0.73.0-nightly.20261208.g1de1add13",
+      "summary": "## What's Changed * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13",
       "source": "GitHub: google-gemini/gemini-cli",
-      "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
-      "published_at": "2026-12-05T01:19:21.000Z",
-      "score": 78,
+      "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
+      "published_at": "2026-12-08T01:25:09.000Z",
+      "score": 58,
       "tags": [
-        "Gemini",
-        "Infra AI"
+        "Gemini"
       ],
       "why_it_matters": "Util para contexto largo, segunda opinion, busqueda amplia y automatizaciones con herramientas Google.",
       "relevant": true
     },
     {
+      "id": 14,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "aivy-mcp 0.12.0",
+      "summary": "MCP server for the Aivy Developer API: let your AI assistant read and control your own solar + battery system.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/aivy-mcp/0.12.0/",
+      "published_at": "2026-12-07T08:04:51.000Z",
+      "score": 58,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
+      "id": 15,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "pvsyst-cli-mcp 0.47.0",
+      "summary": "100% headless workspace-scoped MCP server and Python engineering adapter for PVsyst 8 (Grid + Off-Grid PV+BESS+Genset, workspace component selection & post-sim verification gate, MV/HV transformers, 3D DEM terrain, TOU/spot economics, and Plotly/Excel reports)",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/pvsyst-cli-mcp/0.47.0/",
+      "published_at": "2026-12-07T07:41:46.000Z",
+      "score": 58,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
+      "id": 16,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "Show HN: Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization",
+      "summary": "Static site hosting with a built-in blog, a Pages editor, an AI SEO engine (sitemaps, robots.txt, llms.txt, Markdown copies, schema, broken-link checks), speed optimization and an MCP server for AI agents, served from Cloudflare's edge.",
+      "source": "Fylo.host",
+      "source_url": "https://fylo.host/",
+      "published_at": "2026-12-07T07:27:39.000Z",
+      "score": 58,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
+      "id": 17,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "verfy 0.52.0",
+      "summary": "Verfy: guard coding-agent tool calls, scan and lock MCP tools, and sign a verifiable receipt for every action.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/verfy/0.52.0/",
+      "published_at": "2026-12-07T07:19:25.000Z",
+      "score": 58,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
       "id": 18,
       "kind": "newsapi",
-      "technology": "Claude",
-      "title": "bitranox-skills 12.1.0",
-      "summary": "The bitranox Claude Code skill collection and its hooks, installable without the plugin marketplace.",
+      "technology": "Infra AI",
+      "title": "peliscan-mcp 0.3.0",
+      "summary": "Turn a public web page into a reusable data API: MCP tools for the Peliscan Data API",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/bitranox-skills/12.1.0/",
-      "published_at": "2026-12-06T22:02:21.000Z",
-      "score": 74,
+      "source_url": "https://pypi.org/project/peliscan-mcp/0.3.0/",
+      "published_at": "2026-12-07T07:19:07.000Z",
+      "score": 58,
       "tags": [
-        "Claude",
-        "Codex"
+        "Infra AI"
       ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
       "relevant": true
     },
     {
       "id": 19,
       "kind": "newsapi",
-      "technology": "Claude",
-      "title": "nousergon-lib 0.124.251",
-      "summary": "Shared utilities for the Nous Ergon (Crucible) modules: preflight, logging, ArcticDB, dates, decision capture, cost telemetry, Anthropic payload chokepoint, artifact freshness, windowed artifact resolution, RAG, agent schemas, SSM secrets, Telegram + SNS aler…",
+      "technology": "Infra AI",
+      "title": "peliscan-mcp added to PyPI",
+      "summary": "Turn a public web page into a reusable data API: MCP tools for the Peliscan Data API",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/nousergon-lib/0.124.251/",
-      "published_at": "2026-12-06T21:57:14.000Z",
-      "score": 68,
+      "source_url": "https://pypi.org/project/peliscan-mcp/",
+      "published_at": "2026-12-07T07:19:07.000Z",
+      "score": 58,
       "tags": [
-        "Claude"
+        "Infra AI"
       ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
       "relevant": true
     },
     {
       "id": 20,
       "kind": "newsapi",
       "technology": "Infra AI",
-      "title": "strava-mcp-server-hnrx 2.1.0",
-      "summary": "A Model Context Protocol (MCP) server that exposes the Strava API v3 as tools, resources, and prompts for AI agents.",
+      "title": "indialens-mcp 0.1.0",
+      "summary": "IndiaLens: an MCP server for daily life in India: mandi prices, weather, air quality, gold & silver rates and pincode lookup, from free public APIs.",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/strava-mcp-server-hnrx/2.1.0/",
-      "published_at": "2026-12-06T22:08:00.000Z",
-      "score": 66,
+      "source_url": "https://pypi.org/project/indialens-mcp/0.1.0/",
+      "published_at": "2026-12-07T07:17:50.000Z",
+      "score": 58,
       "tags": [
         "Infra AI"
       ],
@@ -427,12 +412,12 @@
       "id": 21,
       "kind": "newsapi",
       "technology": "Infra AI",
-      "title": "piton-cli 0.5.5",
-      "summary": "Piton — Deterministic split-hash MCP lockfile, coding-agent RCE linter, and CEL/Cedar/IDE policy compiler",
+      "title": "indialens-mcp added to PyPI",
+      "summary": "IndiaLens: an MCP server for daily life in India: mandi prices, weather, air quality, gold & silver rates and pincode lookup, from free public APIs.",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/piton-cli/0.5.5/",
-      "published_at": "2026-12-06T22:34:19.000Z",
-      "score": 62,
+      "source_url": "https://pypi.org/project/indialens-mcp/",
+      "published_at": "2026-12-07T07:17:50.000Z",
+      "score": 58,
       "tags": [
         "Infra AI"
       ],
@@ -442,51 +427,52 @@
     {
       "id": 22,
       "kind": "newsapi",
-      "technology": "Infra AI",
-      "title": "bookamate-mcp 0.1.0",
-      "summary": "Unofficial local MCP server for the bookamat API, built on bookamate",
+      "technology": "Claude",
+      "title": "brenducate-sdk 0.2.2",
+      "summary": "Per-tenant margin guardrails, same-family Smart Degradation, and sub-millisecond loop interception for OpenAI and Anthropic agents.",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/bookamate-mcp/0.1.0/",
-      "published_at": "2026-12-06T22:31:00.000Z",
-      "score": 62,
+      "source_url": "https://pypi.org/project/brenducate-sdk/0.2.2/",
+      "published_at": "2026-12-07T07:11:45.000Z",
+      "score": 58,
       "tags": [
-        "Infra AI"
+        "Claude",
+        "ChatGPT / OpenAI"
       ],
-      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
       "relevant": true
     },
     {
       "id": 23,
-      "kind": "newsapi",
-      "technology": "Infra AI",
-      "title": "bookamate-mcp added to PyPI",
-      "summary": "Unofficial local MCP server for the bookamat API, built on bookamate",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/bookamate-mcp/",
-      "published_at": "2026-12-06T22:30:56.000Z",
-      "score": 62,
+      "kind": "rss",
+      "technology": "Claude",
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-r...",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "published_at": "2026-12-07T09:37:20.000Z",
+      "score": 54,
       "tags": [
-        "Infra AI"
+        "Claude",
+        "ChatGPT / OpenAI"
       ],
-      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
-      "relevant": true
+      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "relevant": false
     },
     {
       "id": 24,
-      "kind": "newsapi",
-      "technology": "Codex",
-      "title": "amberlib 0.2.0",
-      "summary": "Model-agnostic GPU daemon (amberd) and continual compiler CLI (amber) for coding agents optimizing custom LLM inference engines",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/amberlib/0.2.0/",
-      "published_at": "2026-12-06T22:30:12.000Z",
-      "score": 62,
+      "kind": "github_release",
+      "technology": "Gemini",
+      "title": "Release v0.72.1",
+      "summary": "## What's Changed * fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1",
+      "source": "GitHub: google-gemini/gemini-cli",
+      "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "published_at": "2026-12-07T09:17:40.000Z",
+      "score": 54,
       "tags": [
-        "Codex",
-        "Infra AI"
+        "Gemini"
       ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-      "relevant": true
+      "why_it_matters": "Util para contexto largo, segunda opinion, busqueda amplia y automatizaciones con herramientas Google.",
+      "relevant": false
     }
   ]
 }
