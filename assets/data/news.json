@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-17T16:59:26.130Z",
+  "generated_at": "2026-12-18T16:31:45.099Z",
   "items": [
     {
       "id": 1,
       "category": "cybersecurity",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the...",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis...",
       "source": "The Hacker News",
-      "source_url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "published_at": "2026-12-17T14:55:00.000Z"
+      "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published_at": "2026-12-18T12:02:23.000Z"
     },
     {
       "id": 2,
       "category": "devops",
-      "title": "python-to-kubernetes-framework 1.29.0",
-      "summary": "Python workflow execution, application-aware Kubernetes cluster provisioning and task placement, and hybrid reactive autoscaling",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/python-to-kubernetes-framework/1.29.0/",
-      "published_at": "2026-12-16T16:04:22.000Z"
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline p...",
+      "source": "Amazon.com",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "published_at": "2026-12-17T16:07:06.000Z"
     },
     {
       "id": 3,
       "category": "cybersecurity",
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing...",
       "source": "BleepingComputer",
-      "source_url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "published_at": "2026-12-17T16:38:25.000Z"
+      "source_url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "published_at": "2026-12-18T15:00:10.000Z"
     }
   ]
 }
