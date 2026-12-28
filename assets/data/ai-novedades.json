@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:44:16.611Z",
+  "generated_at": "2026-12-28T19:55:20.758Z",
   "lookback_hours": 72,
   "stack_focus": [
     "OpenClaw",
@@ -11,7 +11,7 @@
     "Infra AI"
   ],
   "source_counts": {
-    "rss": 30,
+    "rss": 31,
     "github": 5,
     "newsapi": 50
   },
@@ -20,11 +20,11 @@
     "relevant_count": 8,
     "telegram_summary": [
       {
-        "technology": "Claude",
-        "title": "asink-cli 0.19.1",
-        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+        "technology": "OpenClaw",
+        "title": "kneepad 0.3.12",
+        "benefit": "Puede mejorar el router, las tareas recurrentes, la mensajeria Telegram o la experiencia de asistente local.",
         "score": 100,
-        "url": "https://pypi.org/project/asink-cli/0.19.1/"
+        "url": "https://pypi.org/project/kneepad/0.3.12/"
       },
       {
         "technology": "Codex",
@@ -32,6 +32,27 @@
         "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
         "score": 98,
         "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/"
+      },
+      {
+        "technology": "Claude",
+        "title": "ha-mcp-dev 10.0.1.dev4263",
+        "benefit": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+        "score": 94,
+        "url": "https://pypi.org/project/ha-mcp-dev/10.0.1.dev4263/"
+      },
+      {
+        "technology": "Codex",
+        "title": "0.181.0-alpha.34",
+        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+        "score": 90,
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34"
+      },
+      {
+        "technology": "Codex",
+        "title": "0.181.0-alpha.33",
+        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+        "score": 90,
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33"
       },
       {
         "technology": "Codex",
@@ -53,27 +74,6 @@
         "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
         "score": 90,
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30"
-      },
-      {
-        "technology": "Codex",
-        "title": "0.181.0-alpha.29",
-        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-        "score": 90,
-        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29"
-      },
-      {
-        "technology": "Codex",
-        "title": "0.181.0-alpha.28",
-        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-        "score": 90,
-        "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28"
-      },
-      {
-        "technology": "Codex",
-        "title": "x410fix added to PyPI",
-        "benefit": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-        "score": 86,
-        "url": "https://pypi.org/project/x410fix/"
       }
     ]
   },
@@ -81,20 +81,19 @@
     {
       "id": 1,
       "kind": "newsapi",
-      "technology": "Claude",
-      "title": "asink-cli 0.19.1",
-      "summary": "Write your AI coding agents once. Use them in Claude Code, Codex, Gemini CLI, Grok Build and Antigravity. Share skills, MCP servers, hooks and command permissions between them too.",
+      "technology": "OpenClaw",
+      "title": "kneepad 0.3.12",
+      "summary": "Safety, approval and audit control plane for AI coding agents: deterministic checks outside the model, signed team policies, one-action approvals, an MCP gateway, safety copies and a tamper-evident log.",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/asink-cli/0.19.1/",
-      "published_at": "2026-12-27T02:16:05.000Z",
+      "source_url": "https://pypi.org/project/kneepad/0.3.12/",
+      "published_at": "2026-12-27T19:22:45.000Z",
       "score": 100,
       "tags": [
-        "Claude",
+        "OpenClaw",
         "Codex",
-        "Gemini",
         "Infra AI"
       ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "why_it_matters": "Puede mejorar el router, las tareas recurrentes, la mensajeria Telegram o la experiencia de asistente local.",
       "relevant": true
     },
     {
@@ -105,7 +104,7 @@
       "summary": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry...",
       "source": "Google Developers Blog",
       "source_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "published_at": "2026-12-28T02:44:15.915Z",
+      "published_at": "2026-12-28T19:55:19.818Z",
       "score": 98,
       "tags": [
         "Codex",
@@ -117,6 +116,58 @@
     },
     {
       "id": 3,
+      "kind": "newsapi",
+      "technology": "Claude",
+      "title": "ha-mcp-dev 10.0.1.dev4263",
+      "summary": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/ha-mcp-dev/10.0.1.dev4263/",
+      "published_at": "2026-12-27T19:06:03.000Z",
+      "score": 94,
+      "tags": [
+        "Claude",
+        "ChatGPT / OpenAI",
+        "Infra AI"
+      ],
+      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "relevant": true
+    },
+    {
+      "id": 4,
+      "kind": "github_release",
+      "technology": "Codex",
+      "title": "0.181.0-alpha.34",
+      "summary": "Release 0.181.0-alpha.34",
+      "source": "GitHub: openai/codex",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "published_at": "2026-12-28T17:39:14.000Z",
+      "score": 90,
+      "tags": [
+        "Codex",
+        "ChatGPT / OpenAI"
+      ],
+      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+      "relevant": true
+    },
+    {
+      "id": 5,
+      "kind": "github_release",
+      "technology": "Codex",
+      "title": "0.181.0-alpha.33",
+      "summary": "Release 0.181.0-alpha.33",
+      "source": "GitHub: openai/codex",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "published_at": "2026-12-28T06:53:21.000Z",
+      "score": 90,
+      "tags": [
+        "Codex",
+        "ChatGPT / OpenAI"
+      ],
+      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+      "relevant": true
+    },
+    {
+      "id": 6,
       "kind": "github_release",
       "technology": "Codex",
       "title": "0.181.0-alpha.32",
@@ -133,7 +184,7 @@
       "relevant": true
     },
     {
-      "id": 4,
+      "id": 7,
       "kind": "github_release",
       "technology": "Codex",
       "title": "0.181.0-alpha.31",
@@ -150,7 +201,7 @@
       "relevant": true
     },
     {
-      "id": 5,
+      "id": 8,
       "kind": "github_release",
       "technology": "Codex",
       "title": "0.181.0-alpha.30",
@@ -167,49 +218,32 @@
       "relevant": true
     },
     {
-      "id": 6,
-      "kind": "github_release",
-      "technology": "Codex",
-      "title": "0.181.0-alpha.29",
-      "summary": "Release 0.181.0-alpha.29",
-      "source": "GitHub: openai/codex",
-      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
-      "published_at": "2026-12-27T09:53:10.000Z",
-      "score": 90,
+      "id": 9,
+      "kind": "newsapi",
+      "technology": "ChatGPT / OpenAI",
+      "title": "project-away 0.1.39",
+      "summary": "The bridge between you and your AI agents, controlled by your hands, face and voice: hands-free PC control, dictation, Agent Link (MCP) and more. Local-first.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/project-away/0.1.39/",
+      "published_at": "2026-12-27T19:19:58.000Z",
+      "score": 86,
       "tags": [
-        "Codex",
-        "ChatGPT / OpenAI"
+        "ChatGPT / OpenAI",
+        "Infra AI"
       ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+      "why_it_matters": "Puede mejorar voz, latencia, reasoning, generacion multimodal o integraciones API del stack Jarvis/OpenClaw.",
       "relevant": true
     },
     {
-      "id": 7,
-      "kind": "github_release",
-      "technology": "Codex",
-      "title": "0.181.0-alpha.28",
-      "summary": "Release 0.181.0-alpha.28",
-      "source": "GitHub: openai/codex",
-      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
-      "published_at": "2026-12-27T08:18:49.000Z",
-      "score": 90,
-      "tags": [
-        "Codex",
-        "ChatGPT / OpenAI"
-      ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-      "relevant": true
-    },
-    {
-      "id": 8,
+      "id": 10,
       "kind": "newsapi",
       "technology": "Codex",
-      "title": "x410fix added to PyPI",
-      "summary": "100% free, zero-key offline scanner & migrator for discontinued kaitoeasyapi Apify Actors & api.twitterapi.io (HTTP 410 Gone) with CLI, flat MCP & 5 Skills.",
+      "title": "sqlite-agent-bus 0.9.0",
+      "summary": "Fast, zero-dependency SQLite coordination bus (CLI, Skill & MCP server) for cross-provider AI coding agents",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/x410fix/",
-      "published_at": "2026-12-27T01:18:04.000Z",
-      "score": 86,
+      "source_url": "https://pypi.org/project/sqlite-agent-bus/0.9.0/",
+      "published_at": "2026-12-27T19:48:35.000Z",
+      "score": 82,
       "tags": [
         "Codex",
         "Infra AI"
@@ -218,14 +252,31 @@
       "relevant": true
     },
     {
-      "id": 9,
+      "id": 11,
+      "kind": "newsapi",
+      "technology": "Codex",
+      "title": "ihmt-memory 1.4.1",
+      "summary": "Long-term memory for AI coding agents as a tree of plain local files, served over MCP.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/ihmt-memory/1.4.1/",
+      "published_at": "2026-12-27T19:04:37.000Z",
+      "score": 82,
+      "tags": [
+        "Codex",
+        "Infra AI"
+      ],
+      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
+      "relevant": true
+    },
+    {
+      "id": 12,
       "kind": "rss",
       "technology": "OpenClaw",
       "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
       "summary": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copi...",
       "source": "Google Developers Blog",
       "source_url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
-      "published_at": "2026-12-28T02:44:15.916Z",
+      "published_at": "2026-12-28T19:55:19.819Z",
       "score": 78,
       "tags": [
         "OpenClaw",
@@ -236,7 +287,40 @@
       "relevant": true
     },
     {
-      "id": 10,
+      "id": 13,
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "remmap 0.3.0",
+      "summary": "Unified AI, MCP, Agentic & Snowflake Security CLI with OCSF 1.3.0, SARIF 2.1.0, and OWASP Agentic/MCP Top 10 output.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/remmap/0.3.0/",
+      "published_at": "2026-12-27T19:20:31.000Z",
+      "score": 76,
+      "tags": [
+        "Infra AI"
+      ],
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "relevant": true
+    },
+    {
+      "id": 14,
+      "kind": "newsapi",
+      "technology": "OpenClaw",
+      "title": "jupygate 0.2.5",
+      "summary": "Jupyter kernel and terminal gateway with an MCP server, as a single binary",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/jupygate/0.2.5/",
+      "published_at": "2026-12-27T19:50:00.000Z",
+      "score": 74,
+      "tags": [
+        "OpenClaw",
+        "Infra AI"
+      ],
+      "why_it_matters": "Puede mejorar el router, las tareas recurrentes, la mensajeria Telegram o la experiencia de asistente local.",
+      "relevant": true
+    },
+    {
+      "id": 15,
       "kind": "rss",
       "technology": "Claude",
       "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
@@ -254,66 +338,15 @@
       "relevant": true
     },
     {
-      "id": 11,
+      "id": 16,
       "kind": "newsapi",
       "technology": "Claude",
-      "title": "thinkeryzu-agent-proxy 0.3.4",
-      "summary": "Turn-aware JSON stream around an interactive claude TUI or codex app-server.",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/thinkeryzu-agent-proxy/0.3.4/",
-      "published_at": "2026-12-27T02:27:25.000Z",
-      "score": 74,
-      "tags": [
-        "Claude",
-        "Codex"
-      ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
-      "relevant": true
-    },
-    {
-      "id": 12,
-      "kind": "newsapi",
-      "technology": "Codex",
-      "title": "optio-codex 0.10.32",
-      "summary": "Run OpenAI Codex as an optio task; local subprocess; ttyd-served TUI iframe.",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/optio-codex/0.10.32/",
-      "published_at": "2026-12-27T01:47:53.000Z",
-      "score": 74,
-      "tags": [
-        "Codex",
-        "ChatGPT / OpenAI"
-      ],
-      "why_it_matters": "Puede potenciar automatizaciones de repos, skills, refactors y tareas de desarrollo sobre tu workspace.",
-      "relevant": true
-    },
-    {
-      "id": 13,
-      "kind": "newsapi",
-      "technology": "Gemini",
-      "title": "gemini-desktop-control added to PyPI",
-      "summary": "Windows Glass-Box, Muscle Memory & Golden Channels Autonomous Desktop OS MCP Server (16 lean schemas / 75 tools)",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/gemini-desktop-control/",
-      "published_at": "2026-12-27T01:37:48.000Z",
-      "score": 74,
-      "tags": [
-        "Gemini",
-        "Infra AI"
-      ],
-      "why_it_matters": "Util para contexto largo, segunda opinion, busqueda amplia y automatizaciones con herramientas Google.",
-      "relevant": true
-    },
-    {
-      "id": 14,
-      "kind": "rss",
-      "technology": "Claude",
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their i...",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-      "published_at": "2026-12-26T13:36:24.000Z",
-      "score": 74,
+      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "summary": "Google will block some types of cryptography research on its Gemini AI platforms. Imen Ben Youssef / Hans Lucas / AFP via Getty Images Gemini will now block some inquiries related to cryptographic research, Google said. In placing the restrictions, Google joi…",
+      "source": "Biztoc.com",
+      "source_url": "https://biztoc.com/x/9c0f81d5c2c23f4d",
+      "published_at": "2026-12-27T19:46:00.000Z",
+      "score": 70,
       "tags": [
         "Claude",
         "ChatGPT / OpenAI",
@@ -323,63 +356,33 @@
       "relevant": true
     },
     {
-      "id": 15,
-      "kind": "newsapi",
-      "technology": "Infra AI",
-      "title": "pictograph 1.70.24",
-      "summary": "Computer vision MCP server, CLI and Python SDK: your agent watches a live camera (webcam, video, RTSP) on your own device. Label with SAM3, train RF-DETR, YOLOX and anomaly models, and run them on a Mac, an NVIDIA GPU or in the browser.",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/pictograph/1.70.24/",
-      "published_at": "2026-12-27T02:23:53.000Z",
-      "score": 70,
-      "tags": [
-        "Infra AI"
-      ],
-      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
-      "relevant": true
-    },
-    {
-      "id": 16,
-      "kind": "newsapi",
-      "technology": "Infra AI",
-      "title": "korean-tax-mcp 1.0.4",
-      "summary": "Korea (South Korea) tax law MCP server (73 tools) — point-in-time statutes, NTS rulings, court and tribunal decisions, 96 tax treaties and withholding rates, residency and PE tests, transfer pricing; for foreign companies and expats too. 한국 세법 근거 MCP",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/korean-tax-mcp/1.0.4/",
-      "published_at": "2026-12-27T02:43:21.000Z",
-      "score": 68,
-      "tags": [
-        "Infra AI"
-      ],
-      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
-      "relevant": true
-    },
-    {
       "id": 17,
       "kind": "newsapi",
-      "technology": "Infra AI",
-      "title": "korean-tax-mcp 1.0.1",
-      "summary": "Korea (South Korea) tax law MCP server (73 tools) — point-in-time statutes, NTS rulings, court and tribunal decisions, 96 tax treaties and withholding rates, residency and PE tests, transfer pricing; for foreign companies and expats too. 한국 세법 근거 MCP",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/korean-tax-mcp/1.0.1/",
-      "published_at": "2026-12-27T01:03:01.000Z",
-      "score": 68,
+      "technology": "Claude",
+      "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
+      "summary": "In placing the restrictions on Gemini, Google joins Anthropic and OpenAI, who implemented similar blocks earlier this month.",
+      "source": "Business Insider",
+      "source_url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
+      "published_at": "2026-12-27T19:34:25.000Z",
+      "score": 70,
       "tags": [
-        "Infra AI"
+        "Claude",
+        "ChatGPT / OpenAI",
+        "Gemini"
       ],
-      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
       "relevant": true
     },
     {
       "id": 18,
       "kind": "newsapi",
       "technology": "Infra AI",
-      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-      "summary": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM inference and image generation, paid in USDC. - Pinchloaf/compute-on-demand-ma...",
-      "source": "Github.com",
-      "source_url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
-      "published_at": "2026-12-27T02:19:58.000Z",
-      "score": 66,
+      "title": "whatsapp-data-sdk 1.4.0",
+      "summary": "Typed Python client and local MCP server for the WhatsApp Data API (checkleaked.cc / RapidAPI): profile info, phone breaches, carrier lookup, Telegram, OSINT, bulk checks and a money-saving cache-first lookup.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/whatsapp-data-sdk/1.4.0/",
+      "published_at": "2026-12-27T19:04:53.000Z",
+      "score": 70,
       "tags": [
         "Infra AI"
       ],
@@ -389,29 +392,29 @@
     {
       "id": 19,
       "kind": "newsapi",
-      "technology": "Claude",
-      "title": "dark-factory-cli 0.9.3",
-      "summary": "Local factory of hierarchical AI agents (Claude Code, Cursor, OpenCode and Antigravity) with file-based state",
+      "technology": "Infra AI",
+      "title": "mcp-proxy-adapter-dev 12.2.0",
+      "summary": "Powerful JSON-RPC microservices framework with built-in security, authentication, proxy registration, queue-backed command execution for long-running operations, and configurable HTTP timeouts for mTLS connections",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/dark-factory-cli/0.9.3/",
-      "published_at": "2026-12-27T02:42:01.000Z",
-      "score": 62,
+      "source_url": "https://pypi.org/project/mcp-proxy-adapter-dev/12.2.0/",
+      "published_at": "2026-12-27T19:39:14.000Z",
+      "score": 68,
       "tags": [
-        "Claude"
+        "Infra AI"
       ],
-      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
       "relevant": true
     },
     {
       "id": 20,
       "kind": "newsapi",
       "technology": "Infra AI",
-      "title": "slicevm-mcp 0.18.4",
-      "summary": "Slice MCP server: give an AI agent a JS/TS sandbox. Local through the slice binary, or a stdio bridge to Slice Cloud.",
+      "title": "memry 0.2.52",
+      "summary": "The open, self-hostable memory layer for AI agents. MCP-native, local-first, research-grade.",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/slicevm-mcp/0.18.4/",
-      "published_at": "2026-12-27T01:52:12.000Z",
-      "score": 62,
+      "source_url": "https://pypi.org/project/memry/0.2.52/",
+      "published_at": "2026-12-27T19:50:24.000Z",
+      "score": 66,
       "tags": [
         "Infra AI"
       ],
@@ -422,12 +425,12 @@
       "id": 21,
       "kind": "newsapi",
       "technology": "Infra AI",
-      "title": "localcpa 0.6.2",
-      "summary": "LocalCPA: 100% local, zero-dependency AI-agent bookkeeping, bank reconciliation, CPA accounting, Excel & prior-bookkeeper audit, US GAAP, GASB, Single Audit & federal tax MCP server (73 deterministic tools) and offline UI.",
+      "title": "lacuna-research-mcp 0.6.36",
+      "summary": "Search 2.3M ML and AI papers (arXiv, OpenReview), benchmark leaderboards, linked GitHub code and Hugging Face datasets/models, research directions, authors, and conference schedules.",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/localcpa/0.6.2/",
-      "published_at": "2026-12-27T01:44:52.000Z",
-      "score": 62,
+      "source_url": "https://pypi.org/project/lacuna-research-mcp/0.6.36/",
+      "published_at": "2026-12-27T19:36:48.000Z",
+      "score": 66,
       "tags": [
         "Infra AI"
       ],
@@ -436,29 +439,30 @@
     },
     {
       "id": 22,
-      "kind": "newsapi",
-      "technology": "Infra AI",
-      "title": "embed-client 4.0.110",
-      "summary": "Async client for the Embedding Service API. Canonical class: EmbeddingClient (JSON-RPC via mcp-proxy-adapter >=12.1.2,",
-      "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/embed-client/4.0.110/",
-      "published_at": "2026-12-27T01:44:10.000Z",
+      "kind": "rss",
+      "technology": "Claude",
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average of 24.6 percentage poi...",
+      "source": "The Decoder",
+      "source_url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "published_at": "2026-12-28T18:41:12.000Z",
       "score": 62,
       "tags": [
-        "Infra AI"
+        "Claude",
+        "Codex"
       ],
-      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
+      "why_it_matters": "Sirve para decidir cambios de modelo, delegacion de tareas complejas y mejores flujos de codigo/revision.",
       "relevant": true
     },
     {
       "id": 23,
       "kind": "newsapi",
       "technology": "Infra AI",
-      "title": "zetaapi-mcp 0.1.4",
-      "summary": "Official MCP server for the Zeta API: MetaTrader 4 and 5 accounts as tools for AI agents, no terminal to run.",
+      "title": "agentic-composite-memory 0.8.0",
+      "summary": "Enterprise Multi-Tenant Ontology-Grounded Composite Memory SDK, MCP Server & Platform Service for Google ADK Agents",
       "source": "Pypi.org",
-      "source_url": "https://pypi.org/project/zetaapi-mcp/0.1.4/",
-      "published_at": "2026-12-27T01:00:23.000Z",
+      "source_url": "https://pypi.org/project/agentic-composite-memory/0.8.0/",
+      "published_at": "2026-12-27T19:36:27.000Z",
       "score": 62,
       "tags": [
         "Infra AI"
@@ -468,18 +472,18 @@
     },
     {
       "id": 24,
-      "kind": "rss",
-      "technology": "ChatGPT / OpenAI",
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder.",
-      "source": "The Decoder",
-      "source_url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-      "published_at": "2026-12-26T10:19:36.000Z",
+      "kind": "newsapi",
+      "technology": "Infra AI",
+      "title": "deltacat-client 0.1.400",
+      "summary": "Lightweight REST client and thin MCP scaffolding for the DeltaCAT API server.",
+      "source": "Pypi.org",
+      "source_url": "https://pypi.org/project/deltacat-client/0.1.400/",
+      "published_at": "2026-12-27T19:21:10.000Z",
       "score": 62,
       "tags": [
-        "ChatGPT / OpenAI"
+        "Infra AI"
       ],
-      "why_it_matters": "Puede mejorar voz, latencia, reasoning, generacion multimodal o integraciones API del stack Jarvis/OpenClaw.",
+      "why_it_matters": "Impacta directo en despliegue, performance, observabilidad, seguridad o costos de la infra de IA.",
       "relevant": true
     }
   ]
